@@ -13,6 +13,7 @@ on:
 
 permissions:
   contents: write
+  actions: write
 
 concurrency:
   group: update-assets
@@ -50,3 +51,6 @@ jobs:
             git commit -q -m "update readme"
             git push -q
           fi
+      - name: Keep the daily schedule alive
+        continue-on-error: true
+        run: gh api -X PUT "repos/${GITHUB_REPOSITORY}/actions/workflows/update-assets.yml/enable"

@@ -1,0 +1,37 @@
+{
+  "_note": "No card backgrounds: images are transparent and sit on GitHub's page colour. 'page' is only used to mask strings behind small labels. Dark text colours = blue/pink/purple; light theme uses navy text.",
+  "contrast_on_page": {
+    "dark": {
+      "text": 14.11,
+      "dim": 6.06,
+      "blue": 7.34,
+      "pink": 7.38,
+      "purple": 7.25
+    },
+    "light": {
+      "text": 15.01,
+      "dim": 5.68,
+      "blue": 5.86,
+      "pink": 4.82,
+      "purple": 6.11
+    }
+  },
+  "dark": {
+    "page": "#0d1117",
+    "text": "#d4defc",
+    "dim": "#8590bd",
+    "blue": "#6fa0ff",
+    "pink": "#ff6fb5",
+    "purple": "#b08cff",
+    "line": "#2b3a73"
+  },
+  "light": {
+    "page": "#ffffff",
+    "text": "#16215a",
+    "dim": "#586499",
+    "blue": "#2457e6",
+    "pink": "#d12b7e",
+    "purple": "#6d3fe0",
+    "line": "#c5cdee"
+  }
+}

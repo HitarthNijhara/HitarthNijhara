@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 590 210" width="590" height="210" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" xml:space="preserve" role="img" aria-label="Project: lunar-landing-site"><style>@keyframes tw{0%,100%{opacity:var(--a,.6)}50%{opacity:calc(var(--a,.6)*.22)}}
+.st{animation:tw var(--d,3s) ease-in-out infinite}
+.ss{opacity:var(--a,.5)}
+@keyframes blink{0%{opacity:1}50%{opacity:0}}
+@keyframes fin{from{opacity:0}to{opacity:1}}
+@keyframes fup{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}</style><defs><linearGradient id="rl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6fa0ff"/><stop offset="1" stop-color="#ff6fb5"/></linearGradient></defs>
+<rect x="2" y="8" width="2.5" height="190" rx="1.2" fill="url(#rl)" style="animation:fin .6s ease-out 0.75s both"/>
+<g style="animation:fin .5s ease-out 0.75s both"><text x="26" y="34" font-size="24" font-weight="700" fill="#6fa0ff">lunar-landing-site</text><text x="298.8" y="34" font-size="22" fill="#ff6fb5">↗</text></g>
+<text x="26" y="58" font-size="14" fill="#8590bd" style="animation:fin .5s ease-out 0.9s both">HitarthNijhara/lunar-landing-site</text>
+<text x="26" y="94" font-size="16" fill="#d4defc" style="animation:fin .35s ease-out 1.05s both">Interactive companion to our FM116 lunar landing site</text><text x="26" y="117" font-size="16" fill="#d4defc" style="animation:fin .35s ease-out 1.21s both">selection project</text>
+<g style="animation:fin .5s ease-out 1.75s both" font-size="15">
+<circle cx="32" cy="190" r="5" fill="#b08cff"/><text x="46" y="195" fill="#8590bd">TypeScript</text>
+<text x="582" y="195" text-anchor="end" fill="#ff6fb5">live + repo ↗</text></g></svg>
